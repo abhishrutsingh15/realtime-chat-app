@@ -1,0 +1,6 @@
+.idea/
+.env
+**/private.pem
+**/node_modules/
+**/target/
+**/dist/
