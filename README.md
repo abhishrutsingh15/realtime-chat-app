@@ -85,7 +85,3 @@ cd frontend
 npm install
 npm test
 ```
-
-## License
-
-This project is available for personal and educational use.
